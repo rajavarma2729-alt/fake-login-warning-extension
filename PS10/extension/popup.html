@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trusted Domains</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Trusted domains</h1>
+  <p class="hint">You will not get the "untrusted site" warning on these sites. Use <code>*.example.com</code> to include subdomains.</p>
+
+  <div class="row">
+    <input id="domainInput" type="text" placeholder="example.com" autocomplete="off" spellcheck="false">
+    <button id="saveBtn">Save</button>
+  </div>
+  <button id="currentBtn" class="secondary">Add current site</button>
+
+  <div id="status" role="status" aria-live="polite"></div>
+
+  <ul id="list"></ul>
+  <p id="empty" class="hint" hidden>No trusted domains yet.</p>
+
+  <script src="config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
