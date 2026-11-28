@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo Login Page</title>
+  <style>
+    body{font-family:system-ui,Arial,sans-serif;max-width:360px;margin:80px auto;padding:0 16px;}
+    input{display:block;width:100%;box-sizing:border-box;margin:8px 0 14px;padding:9px;font-size:15px;}
+    button{padding:9px 16px;font-size:15px;}
+  </style>
+</head>
+<body>
+  <h2>Demo Login</h2>
+  <p>Test page for the extension. Nothing here is sent anywhere.</p>
+  <label>Username <input type="text" placeholder="username"></label>
+  <label>Password <input type="password" placeholder="password"></label>
+  <button type="button">Log in</button>
+  <hr>
+  <p><button type="button" id="add">Add a password field dynamically</button></p>
+  <div id="extra"></div>
+  <script>
+    document.getElementById('add').addEventListener('click', function () {
+      var i = document.createElement('input');
+      i.type = 'password'; i.placeholder = 'dynamic password field';
+      document.getElementById('extra').appendChild(i);
+    });
+  </script>
+</body>
+</html>
